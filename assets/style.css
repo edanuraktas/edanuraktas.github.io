@@ -1,0 +1,19 @@
+body {
+  background-color: #FAFAF7;
+  color: #0F2440;
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.6;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+h1, h2 {
+  font-family: Cambria, Georgia, serif;
+}
+
+h2 {
+  border-top: 1px solid #DCE0E6;
+  padding-top: 24px;
+  margin-top: 40px;
+}
