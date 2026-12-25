@@ -27,7 +27,7 @@ T = {
  "switch": "Türkçe", "skip": "Skip to content", "menu": "Main navigation",
  "home_title": "Actuarial Sciences Student",
  "home_desc": "Portfolio of Edanur Aktaş, Actuarial Sciences student at Kırıkkale University: exposure-based risk analysis, insurance and statistical modelling.",
- "headline": "Actuarial Sciences student, learning to measure risk",
+ "headline": "Actuarial Sciences student",
  "intro": "I am an undergraduate at Kırıkkale University. I use this site to share what I am studying, the research project I am developing and what I want to learn next.",
  "facts": [("Expected graduation", "June 2027"), ("Focus", "Actuarial science, risk analysis and statistical modelling"), ("Looking for", "An internship in Istanbul or Ankara, or an entry-level role after graduation")],
  "see": "See projects", "cv_link": "View CV",
